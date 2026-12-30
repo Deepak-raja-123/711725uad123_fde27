@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-30T10:30:05Z",
+  "generated_at": "2026-12-30T10:40:22Z",
   "installation_id": "b3e1788c-d6e4-47c0-958c-2b9fec6fb9d6",
   "integrity_flags": [],
-  "log_head_hash": "a68ae4fd6548c8e13fac48af11ea1812da2e66a63d0f2c240ff073a0a10503e6",
-  "log_head_seq": 38,
-  "previous_commit": "baf00c4b78d619eb323339c23a77406900a6bf1f",
-  "previous_snapshot_hash": "5f43af3dc906c2959a50a9a5b04c6fcab56c4b39f3c62658e8356820595d3e4c",
-  "sealed_count": 1,
-  "sealed_head_sha256": "011ba96e6e03eb421c3cfb5eae7b3575e9866ba0cd4d22046cef1dd69d9478e9",
-  "snapshot_id": "34fe2a51-5afb-44d3-a7a6-331da94e5728",
+  "log_head_hash": "3e63ec6b73047a8d0ceaf3c6f2362e8f09dffd09f3ef370ca90762ac292c6523",
+  "log_head_seq": 51,
+  "previous_commit": "e8c97a8adf93f0e762e4a7c8b4059bf2d58a1540",
+  "previous_snapshot_hash": "1ae190f8d3f0d4797c64b695d0bb05855421beae1dc73fab2e07187192e46d05",
+  "sealed_count": 4,
+  "sealed_head_sha256": "e775615fb6eb54e68c5922e33d1671b436a6a90849ad5f2c9bbe4528b77c15f3",
+  "snapshot_id": "d93a6ed2-5353-40fc-9078-3f3bd9bb6a10",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,10 @@
       {
         "earned_at": "2026-12-30T10:24:11Z",
         "id": "independent_thinker"
+      },
+      {
+        "earned_at": "2026-12-30T10:30:21Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -304,7 +308,7 @@
           },
           {
             "activity_id": "d2-which-first",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -314,7 +318,10 @@
         ],
         "activities_passed": 10,
         "activities_total": 17,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 10000,
+          "score": 10000
+        },
         "module_id": "d02-decisions"
       },
       {
@@ -3014,7 +3021,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 124
+    "xp_total": 127
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
